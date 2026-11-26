@@ -110,13 +110,14 @@ Spectral rulesets for the provider's contracts.
 
 - [Zentria Flow API Rules](https://apis.io/rules/zentriaflow-com/zentriaflow-com-rules/)
 
-#### Security (3)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Zentria Flow Authentication](https://apis.io/security/zentriaflow-com/zentriaflow-com-authentication/)
 - [Zentria Flow Domain Security](https://apis.io/security/zentriaflow-com/zentriaflow-com-domain-security/)
 - [Zentria Flow Trust Center](https://apis.io/security/zentriaflow-com/zentriaflow-com-trust-center/)
+- [Zentria Flow Vulnerability Disclosure](https://apis.io/security/zentriaflow-com/zentriaflow-com-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -132,30 +133,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://zentriaflow.com/developers)
 - [API reference](https://zentriaflow.com/developers)
 - [Pricing](https://zentriaflow.com/pricing)
+- [Support](https://zentriaflow.com/contact)
 - [Blog](https://zentriaflow.com/blog)
+- [Security](https://zentriaflow.com/.well-known/security.txt)
 - [Compliance](https://zentriaflow.com/trust)
 - [Terms of service](https://zentriaflow.com/terms)
 - [Privacy policy](https://zentriaflow.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 55.3** — strong · rubric 0.28.0 · scored 2026-11-16
+**Kin Score 57.3** — strong · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 64.5 |
-| Contract governance | 79.1 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 37.4 |
-| Access clarity | 71.9 |
+| Discoverability | 76.8 |
+| Contract quality | 67.5 |
+| Contract governance | 22.0 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 51.8 |
+| Access clarity | 74.5 |
 
-**Agent readiness 45.5** — agent-ready (gated down from agent-native)
+**Agent readiness 41.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
@@ -164,8 +167,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | unknown |
-| Well Known Catalog | — |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
@@ -177,7 +180,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zentriaflow-com/](https://apis.io/providers/zentriaflow-com/).
 
